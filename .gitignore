@@ -1,0 +1,5 @@
+/data/
+/deck/
+__pycache__/
+.venv/
+*.pt
